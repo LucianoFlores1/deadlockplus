@@ -1,0 +1,28 @@
+[package]
+name = "deadlockplus"
+version = "0.1.0"
+description = "Asistente de builds y enfrentamientos para Deadlock"
+edition = "2024"
+rust-version = "1.90"
+
+[lib]
+name = "deadlockplus_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7.4", features = [] }
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "2.12.5", features = ["tray-icon"] }
+tauri-plugin-log = "2"
+
+[profile.release]
+# Binario pequeño: convive con el juego.
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
