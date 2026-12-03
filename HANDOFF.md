@@ -111,8 +111,8 @@ rediseño visual.
 2. **Probar el instalador en limpio:** ya se genera
    (`src-tauri\target\release\bundle\nsis\DeadlockPlus_0.1.0_x64-setup.exe`, 1,36 MB),
    pero no se ha instalado ni desinstalado.
-3. **Control de versiones:** no hay repositorio git. Crear uno y hacer el primer commit
-   (pendiente de que el usuario lo pida).
+3. **Control de versiones:** hecho. Repositorio git local en la rama `main` (primer
+   commit `c258962`, 03/12/2026). Sin remoto: no se ha subido a GitHub.
 4. **Primeros 3,5 minutos sin datos:** ya hay cuenta atrás desde que el log ve `match_id`
    (sin ver en partida real). Falta: leer del log el héroe propio si aparece.
 5. **Probabilidad de victoria:** modelo sencillo con ventaja de almas y minuto (el reloj
