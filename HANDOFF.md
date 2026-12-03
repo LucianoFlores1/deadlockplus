@@ -112,7 +112,7 @@ rediseño visual.
    (`src-tauri\target\release\bundle\nsis\DeadlockPlus_0.1.0_x64-setup.exe`, 1,36 MB),
    pero no se ha instalado ni desinstalado.
 3. **Control de versiones:** hecho. Repositorio git local en la rama `main` (primer
-   commit `c258962`, 03/12/2026). Remoto privado: https://github.com/LucianoFlores1/deadlockplus
+   commit `c258962`, 03/12/2026). Remoto público: https://github.com/LucianoFlores1/deadlockplus
 4. **Primeros 3,5 minutos sin datos:** ya hay cuenta atrás desde que el log ve `match_id`
    (sin ver en partida real). Falta: leer del log el héroe propio si aparece.
 5. **Probabilidad de victoria:** modelo sencillo con ventaja de almas y minuto (el reloj
