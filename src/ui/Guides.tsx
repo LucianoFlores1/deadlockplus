@@ -227,7 +227,7 @@ export function AbilityOrder(props: { heroId: number }) {
         })}
       </div>
       <p className="muted small skill-legend">
-        El número es el orden del punto. Borde claro: desbloqueo; relleno: mejora.
+        El número es el orden del punto. Círculo rojo: desbloqueo; punto de tinta: mejora.
       </p>
     </div>
   );

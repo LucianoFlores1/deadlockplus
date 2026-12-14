@@ -38,7 +38,8 @@ src/api/client.ts         Cliente de deadlock-api con caché (24 h catálogo, 1 
 src/live/broadcast.ts     Estado en vivo: consulta SQL sobre la retransmisión de espectador
 src/native/game.ts        Estado del juego que publica la parte nativa
 src/ui/                   React: App, Live (en vivo), Guides (builds, habilidades, ayuda),
-                          TitleBar, ErrorBoundary, styles.css (art déco noir)
+                          TitleBar, ErrorBoundary, styles.css ("expediente": hojas de papel
+                          opacas sobre cartón oscuro translúcido)
 src-tauri/src/gamelog.rs  Sigue console.log: cuenta, match_id, fases, fin de partida
 src-tauri/src/hotkey.rs   F8 por consulta de estado de tecla (ver "Trampas")
 src-tauri/src/lib.rs      Ventana, icono junto al reloj, posición a la izquierda (pedido del usuario)
@@ -76,6 +77,14 @@ Sin backend ni base de datos: cada usuario consulta la API desde su IP. Coste ac
 - **PowerShell y acentos:** `Get-Content`/`Set-Content` estropean los acentos de archivos
   UTF-8. Editar con la herramienta de edición o con `[IO.File]` y UTF-8 explícito.
 - **Fuentes:** se importan en `main.tsx` sin extensión (`@fontsource/x/latin-600`).
+  Estilo "expediente" (05/12/2026): IM Fell English SC (títulos), Courier Prime (números),
+  Special Elite (rótulos), Caveat (notas a mano, nunca en texto largo ni en cifras),
+  Barlow Semi Condensed (texto). Las hojas (`.panel`, `.gamebar`, `.hero`, `.slot-main`)
+  redefinen `--muted`, `--good`, `--bad` para tinta; solo el cartón usa `--alpha`.
+  No rotar texto (WebView2 lo emborrona): solo giran cinta, sellos y retratos.
+- **Capturas sin tocar la ventana del usuario:** `pnpm preview` + Edge headless
+  (`--screenshot`) sobre una página de `dist/` con un iframe de la app. El padre necesita
+  `color-scheme:dark` o el iframe pinta un fondo opaco y la translucidez no se ve.
 - **Verificación visual:** `PrintWindow` sobre la ventana "Tauri Window"/"DeadlockPlus"
   captura la interfaz (no la transparencia); `CopyFromScreen` captura lo que se ve de verdad.
 
